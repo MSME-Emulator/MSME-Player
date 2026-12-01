@@ -1,15 +1,29 @@
-# MSME Player
+<p align="center"><img src="docs/images/icon.png" width="128" alt="MSME-logo"></p>
 
-[English](README.md) · **Nederlands**
+<h1 align="center">MSME Player</h1>
 
-**Speel klassieke fruitautomaten op je computer.**
+<p align="center"><b>Speel klassieke Nederlandse fruitautomaten op je computer.</b></p>
 
-MSME is een emulator voor Nederlandse en Engelse fruitautomaten. Hij bootst de echte hardware van de
+<p align="center">
+  <a href="https://github.com/MSME-Emulator/MSME-Player/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/MSME-Emulator/MSME-Player?label=release&color=f5b942"></a>
+  <a href="https://github.com/MSME-Emulator/MSME-Player/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/MSME-Emulator/MSME-Player/total?color=5fb3d9"></a>
+  <img alt="Windows, Linux and macOS" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-8a93a8">
+</p>
+
+<p align="center"><a href="README.md">English</a> · <b>Nederlands</b></p>
+
+![Zes Nederlandse fruitautomaten in MSME](docs/images/machines.jpg)
+<p align="center"><sub>Getoonde layouts: Dami en Patje.</sub></p>
+
+MSME is een emulator voor fruitautomaten, in de eerste plaats gemaakt voor **Nederlandse** kasten. Hij bootst de echte hardware van de
 kast na tot op chipniveau: de processor, de geluidschips, de rollen, lampen, displays en knoppen.
 Het originele spelprogramma draait ongewijzigd, precies zoals het in de kast in het café of de
 speelhal draaide.
 
 De Player-editie opent een layout en laat je die spelen. Hij is gratis te gebruiken.
+
+Ook een aantal **Engelse, Duitse en Tsjechische** kasten draait. Net als de Engelse zijn de Duitse en
+Tsjechische kasten nooit goed getest, dus daar kan af en toe iets misgaan.
 
 ## Downloaden
 
@@ -43,6 +57,8 @@ blijft bewaard. Je zet deze controle uit onder Instellingen → Updates.
 
 ## Een kast spelen
 
+<img src="docs/images/space2000.gif" width="300" align="right" alt="Space 2000 in MSME">
+
 MSME Player opent een **layout**: de afbeelding van de kast met de rollen, lampen en knoppen. Hij leest:
 
 - de eigen layouts van MSME (`.lay`);
@@ -54,23 +70,24 @@ ROMs en geen layouts. De meters en het batterijgeheugen van de kast worden naast
 zodat een kast zijn credits en instellingen onthoudt tussen sessies.
 
 De app is er in het Nederlands en het Engels.
+<br clear="right">
 
 ## Ondersteunde borden
 
 MSME bootst het moederbord na, niet één bepaald spel, dus elke kast die op een ondersteund bord is
 gebouwd kan draaien. Deze borden spelen nu:
 
-| Fabrikant | Borden |
-| --- | --- |
-| Barcrest | MPU2, MPU3, MPU4, MPU4 Video, MPU5 |
-| Bell-Fruit | Scorpion 1, Scorpion 2, Scorpion 4, Scorpion 5, System 83, System 85 |
-| JPM | MPS2, System 5, System 80, Impact, SRU |
-| Heber | Pluto 1, Pluto 5, Pluto 6 |
-| Maygay | M1, Epoch, MV1 |
-| ACE | System One, SP.ACE, ACE 8035 |
-| Astra | IO3 |
-| Project Coin | Proconn |
-| Overig | ADP, Novomatic Z80, NSM MPU-95, Rouvoet, Rouvoet 68000, Summit Coin, Trident, Triple M, Unidesa |
+<table>
+  <tr><td>ACE 8035</td><td>MPU4</td><td>Proconn</td><td>Summit Coin</td></tr>
+  <tr><td>ADP</td><td>MPU4 Video</td><td>Rouvoet</td><td>System 5</td></tr>
+  <tr><td>Epoch</td><td>MPU5</td><td>Rouvoet 68000</td><td>System 80</td></tr>
+  <tr><td>Impact</td><td>MV1</td><td>Scorpion 1</td><td>System 83</td></tr>
+  <tr><td>IO3</td><td>Novomatic Z80</td><td>Scorpion 2</td><td>System 85</td></tr>
+  <tr><td>M1</td><td>NSM MPU-95</td><td>Scorpion 4</td><td>System One</td></tr>
+  <tr><td>MPS2</td><td>Pluto 1</td><td>Scorpion 5</td><td>Trident</td></tr>
+  <tr><td>MPU2</td><td>Pluto 5</td><td>SP.ACE</td><td>Triple M</td></tr>
+  <tr><td>MPU3</td><td>Pluto 6</td><td>SRU</td><td>Unidesa</td></tr>
+</table>
 
 Niet elk spel op een bord is al geprobeerd, en sommige kasten hebben extra instellingen of hardware
 nodig waar nog aan gewerkt wordt. Draait een kast niet, open dan een issue.

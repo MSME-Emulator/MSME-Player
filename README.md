@@ -1,14 +1,28 @@
-# MSME Player
+<p align="center"><img src="docs/images/icon.png" width="128" alt="MSME logo"></p>
 
-**English** · [Nederlands](README.nl.md)
+<h1 align="center">MSME Player</h1>
 
-**Play classic fruit machines on your computer.**
+<p align="center"><b>Play classic Dutch fruit machines on your computer.</b></p>
 
-MSME is an emulator for Dutch and British AWP fruit machines. It emulates the real hardware of the
+<p align="center">
+  <a href="https://github.com/MSME-Emulator/MSME-Player/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/MSME-Emulator/MSME-Player?label=release&color=f5b942"></a>
+  <a href="https://github.com/MSME-Emulator/MSME-Player/releases/latest"><img alt="Downloads" src="https://img.shields.io/github/downloads/MSME-Emulator/MSME-Player/total?color=5fb3d9"></a>
+  <img alt="Windows, Linux and macOS" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-8a93a8">
+</p>
+
+<p align="center"><b>English</b> · <a href="README.nl.md">Nederlands</a></p>
+
+![Six Dutch fruit machines running in MSME](docs/images/machines.jpg)
+<p align="center"><sub>Layouts shown: Dami and Patje.</sub></p>
+
+MSME is an emulator for fruit machines, made in the first place for **Dutch** machines. It emulates the real hardware of the
 machine at the chip level: the processor, the sound chips, the reels, lamps, displays and buttons.
 The original game program runs unchanged, exactly as it did in the cabinet in the café or arcade.
 
 The Player edition loads a layout and lets you play it. It is free to use.
+
+Some **British, German and Czech** machines run as well. Like the British ones, the German and Czech
+machines have never been properly tested, so expect the odd problem there.
 
 ## Download
 
@@ -41,6 +55,8 @@ off under Settings → Updates.
 
 ## Playing a machine
 
+<img src="docs/images/space2000.gif" width="300" align="right" alt="Space 2000 running in MSME">
+
 MSME Player opens a **layout**: the picture of the machine with its reels, lamps and buttons. It reads:
 
 - MSME's own layouts (`.lay`);
@@ -52,23 +68,24 @@ ROMs or layouts. The meters and the machine's battery-backed memory are saved ne
 so a machine remembers its credits and settings between sessions.
 
 The app is available in English and Dutch.
+<br clear="right">
 
 ## Supported boards
 
 MSME emulates the motherboard, not one particular game, so every machine built on a supported board
 can run. These boards currently play:
 
-| Manufacturer | Boards |
-| --- | --- |
-| Barcrest | MPU2, MPU3, MPU4, MPU4 Video, MPU5 |
-| Bell-Fruit | Scorpion 1, Scorpion 2, Scorpion 4, Scorpion 5, System 83, System 85 |
-| JPM | MPS2, System 5, System 80, Impact, SRU |
-| Heber | Pluto 1, Pluto 5, Pluto 6 |
-| Maygay | M1, Epoch, MV1 |
-| ACE | System One, SP.ACE, ACE 8035 |
-| Astra | IO3 |
-| Project Coin | Proconn |
-| Others | ADP, Novomatic Z80, NSM MPU-95, Rouvoet, Rouvoet 68000, Summit Coin, Trident, Triple M, Unidesa |
+<table>
+  <tr><td>ACE 8035</td><td>MPU4</td><td>Proconn</td><td>Summit Coin</td></tr>
+  <tr><td>ADP</td><td>MPU4 Video</td><td>Rouvoet</td><td>System 5</td></tr>
+  <tr><td>Epoch</td><td>MPU5</td><td>Rouvoet 68000</td><td>System 80</td></tr>
+  <tr><td>Impact</td><td>MV1</td><td>Scorpion 1</td><td>System 83</td></tr>
+  <tr><td>IO3</td><td>Novomatic Z80</td><td>Scorpion 2</td><td>System 85</td></tr>
+  <tr><td>M1</td><td>NSM MPU-95</td><td>Scorpion 4</td><td>System One</td></tr>
+  <tr><td>MPS2</td><td>Pluto 1</td><td>Scorpion 5</td><td>Trident</td></tr>
+  <tr><td>MPU2</td><td>Pluto 5</td><td>SP.ACE</td><td>Triple M</td></tr>
+  <tr><td>MPU3</td><td>Pluto 6</td><td>SRU</td><td>Unidesa</td></tr>
+</table>
 
 Not every game on a board has been tried, and some machines need extra settings or hardware that is
 still being worked on. If a machine does not run, please open an issue.
