@@ -24,6 +24,10 @@ The Player edition loads a layout and lets you play it. It is free to use.
 Some **British, German and Czech** machines run as well. Like the British ones, the German and Czech
 machines have never been properly tested, so expect the odd problem there.
 
+> [!TIP]
+> For an explanation of the emulator, how to use it and the machines it plays, see
+> **[fruitemu.nl](https://fruitemu.nl)**.
+
 ## Download
 
 Get the latest version from the **[Releases page](https://github.com/MSME-Emulator/MSME-Player/releases/latest)**.
@@ -92,7 +96,7 @@ still being worked on. If a machine does not run, please open an issue.
 
 ## Questions and problems
 
-Found a bug or a machine that does not run correctly? Open an
+Questions about using MSME are often answered on [fruitemu.nl](https://fruitemu.nl). Found a bug or a machine that does not run correctly? Open an
 [issue](https://github.com/MSME-Emulator/MSME-Player/issues) and mention the machine, the layout
 and what you expected to happen.
 

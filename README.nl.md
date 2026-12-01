@@ -25,6 +25,10 @@ De Player-editie opent een layout en laat je die spelen. Hij is gratis te gebrui
 Ook een aantal **Engelse, Duitse en Tsjechische** kasten draait. Net als de Engelse zijn de Duitse en
 Tsjechische kasten nooit goed getest, dus daar kan af en toe iets misgaan.
 
+> [!TIP]
+> Uitleg over de emulator, hoe je hem gebruikt en welke kasten hij speelt, vind je op
+> **[fruitemu.nl](https://fruitemu.nl)**.
+
 ## Downloaden
 
 Download de nieuwste versie van de **[Releases-pagina](https://github.com/MSME-Emulator/MSME-Player/releases/latest)**.
@@ -94,7 +98,7 @@ nodig waar nog aan gewerkt wordt. Draait een kast niet, open dan een issue.
 
 ## Vragen en problemen
 
-Een fout gevonden, of een kast die niet goed draait? Open een
+Op vragen over het gebruik van MSME staat het antwoord vaak al op [fruitemu.nl](https://fruitemu.nl). Een fout gevonden, of een kast die niet goed draait? Open een
 [issue](https://github.com/MSME-Emulator/MSME-Player/issues) en noem de kast, de layout en wat je
 verwachtte dat er zou gebeuren.
 
