@@ -80,15 +80,16 @@ MSME emulates the motherboard, not one particular game, so every machine built o
 can run. These boards currently play:
 
 <table>
-  <tr><td>ACE 8035</td><td>MPU4</td><td>Proconn</td><td>Summit Coin</td></tr>
-  <tr><td>ADP</td><td>MPU4 Video</td><td>Rouvoet</td><td>System 5</td></tr>
-  <tr><td>Epoch</td><td>MPU5</td><td>Rouvoet 68000</td><td>System 80</td></tr>
-  <tr><td>Impact</td><td>MV1</td><td>Scorpion 1</td><td>System 83</td></tr>
-  <tr><td>IO3</td><td>Novomatic Z80</td><td>Scorpion 2</td><td>System 85</td></tr>
-  <tr><td>M1</td><td>NSM MPU-95</td><td>Scorpion 4</td><td>System One</td></tr>
-  <tr><td>MPS2</td><td>Pluto 1</td><td>Scorpion 5</td><td>Trident</td></tr>
-  <tr><td>MPU2</td><td>Pluto 5</td><td>SP.ACE</td><td>Triple M</td></tr>
-  <tr><td>MPU3</td><td>Pluto 6</td><td>SRU</td><td>Unidesa</td></tr>
+  <tr><td>ACE 8035</td><td>MPU4 Video</td><td>Rouvoet 68000</td><td>System 80</td></tr>
+  <tr><td>ADP</td><td>MPU5</td><td>Scorpion 1</td><td>System 83</td></tr>
+  <tr><td>Epoch</td><td>MV1</td><td>Scorpion 2</td><td>System 85</td></tr>
+  <tr><td>Impact</td><td>Novomatic Z80</td><td>Scorpion 4</td><td>System One</td></tr>
+  <tr><td>IO3</td><td>NSM MPU-95</td><td>Scorpion 5</td><td>Trident</td></tr>
+  <tr><td>M1</td><td>Pluto 1</td><td>SP.ACE</td><td>Triple M</td></tr>
+  <tr><td>MPS2</td><td>Pluto 5</td><td>SRU</td><td>Unidesa</td></tr>
+  <tr><td>MPU2</td><td>Pluto 6</td><td>Stella 68000</td><td></td></tr>
+  <tr><td>MPU3</td><td>Proconn</td><td>Summit Coin</td><td></td></tr>
+  <tr><td>MPU4</td><td>Rouvoet</td><td>System 5</td><td></td></tr>
 </table>
 
 Not every game on a board has been tried, and some machines need extra settings or hardware that is
